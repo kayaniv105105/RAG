@@ -1,0 +1,4 @@
+ Ignore everything at workspace root
+/*
+# Keep root gitignore
+!/.gitignore
